@@ -5,8 +5,8 @@ import { Header } from '../../components/Header';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Engineering Guides & Production Blueprints — Notion Master Studio',
-  description: 'Step-by-step architectural guides on Next.js 16 AI SaaS starters, Claude 3.5 n8n agent workflows, Chrome MV3 extensions, and Supabase Edge functions.',
+  title: 'n8n, Next.js 16 & AI Automation Guides | NM Studio',
+  description: 'Step-by-step guides for n8n WhatsApp clinic reminders, Gmail lead scoring, Google Drive onboarding, Claude token optimization, and Next.js 16 AI SaaS.',
   keywords: [
     'next.js 16 ai saas guide',
     'n8n claude workflows tutorial',
@@ -27,6 +27,56 @@ export const metadata: Metadata = {
 };
 
 const GUIDES = [
+  {
+    slug: 'n8n-clinic-booking-whatsapp-reminders',
+    title: 'How to Build Clinic Booking & 24h WhatsApp Reminders in n8n',
+    tagline: 'Google Calendar conflict checking, E.164 phone normalization, 24h Meta WhatsApp Cloud reminders, and Google Review loops.',
+    readTime: '6 min read',
+    category: 'n8n Clinics',
+    date: 'n8n v1.60+ Verified',
+    productLink: '/product/clinicbook-ai-n8n',
+    productName: 'ClinicBook AI™',
+  },
+  {
+    slug: 'n8n-ai-lead-scoring-gmail-autodrafter',
+    title: 'How to Score Inbound Leads & Auto-Draft Gmail Replies in n8n',
+    tagline: 'Filter disposable/SEO spam, qualify leads 1–100 with AI, deduplicate Google Sheets, and save human-approved Gmail Drafts.',
+    readTime: '6 min read',
+    category: 'n8n Sales',
+    date: 'n8n v1.60+ Verified',
+    productLink: '/product/leadtriage-ai-n8n',
+    productName: 'LeadTriage AI™',
+  },
+  {
+    slug: 'n8n-client-onboarding-google-drive-doc-chaser',
+    title: 'How to Automate Client Onboarding & Missing Doc Chasing in n8n',
+    tagline: 'Auto-provision Google Drive folders on signup, diff required vs received docs, and draft 48h-cooldown Gmail nudges.',
+    readTime: '5 min read',
+    category: 'n8n Ops',
+    date: 'Google Drive v3 Ready',
+    productLink: '/product/docchase-ai-n8n',
+    productName: 'DocChase AI™',
+  },
+  {
+    slug: 'reduce-claude-code-cursor-token-costs',
+    title: 'How to Audit & Cut Claude Code & Cursor Token Bills by 50–80%',
+    tagline: 'Spot uncached 80K+ context loops, down-route boilerplate calls, and calculate exact monthly savings offline.',
+    readTime: '7 min read',
+    category: 'AI FinOps',
+    date: '100% Offline CLI',
+    productLink: '/product/tokenaudit-kit',
+    productName: 'TokenAudit Kit™',
+  },
+  {
+    slug: 'free-claude-md-cursor-rules-nextjs-supabase',
+    title: '50+ Free Cursor Rules & CLAUDE.md Blueprints (Next.js 16 & Supabase)',
+    tagline: 'Enforce async cookies/params, Supabase RLS, and secret-leak protection automatically inside Cursor and Claude Code.',
+    readTime: '5 min read',
+    category: 'Free Tools',
+    date: '$0 Free Download',
+    productLink: '/product/cursorforge-pro-rules',
+    productName: 'CursorForge Pro™ ($0)',
+  },
   {
     slug: 'nextjs-16-multi-provider-ai-saas',
     title: 'How to Architect a Multi-Provider Failover AI SaaS in Next.js 16 & React 19',

@@ -180,7 +180,7 @@ export const CalculatorClient: React.FC = () => {
             <a
               href="https://notionmaster001.gumroad.com/l/tokenaudit-kit/EARLYBIRD"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               data-gumroad-single-product="true"
               className="gumroad-button flex w-full items-center justify-center gap-2 rounded-xl bg-white py-3.5 px-4 font-mono text-xs font-semibold text-zinc-950 hover:bg-zinc-100 transition shadow-sm"
             >

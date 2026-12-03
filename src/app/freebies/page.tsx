@@ -7,8 +7,8 @@ import { Header } from '../../components/Header';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Free Developer Tools, System Prompts & AI Blueprints — Notion Master Studio',
-  description: 'Download 100% free production n8n AI agent workflows, Cursor rules, Claude.md system prompts, and OpenAPI to MCP converters. Commercial license included.',
+  title: 'Free n8n Workflows, Cursor Rules & CLAUDE.md ($0) | NM Studio',
+  description: 'Download 100% free n8n AI agent workflows, Cursor rules, Claude.md system prompts, and OpenAPI-to-MCP tools with commercial license.',
   keywords: [
     'free n8n workflows',
     'free cursor rules',
@@ -21,16 +21,16 @@ export const metadata: Metadata = {
     canonical: 'https://notion-master-showcase-two.vercel.app/freebies',
   },
   openGraph: {
-    title: 'Free Developer Tools & AI Automation Blueprints — Notion Master Studio',
-    description: 'Claim production-grade $0 tools: n8n AI workflows, Cursor rules, and Claude system prompt kits.',
+    title: 'Free n8n Workflows, Cursor Rules & CLAUDE.md ($0)',
+    description: 'Download $0 production developer tools: n8n AI workflows, Cursor rules, and Claude system prompt kits.',
     url: 'https://notion-master-showcase-two.vercel.app/freebies',
     siteName: 'Notion Master Studio',
     type: 'website',
     images: [
       {
         url: 'https://notion-master-showcase-two.vercel.app/products/23-agentforge-n8n.jpg',
-        width: 1200,
-        height: 630,
+        width: 1024,
+        height: 1024,
         alt: 'Free Developer Tools by Notion Master Studio',
       },
     ],

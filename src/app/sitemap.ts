@@ -44,6 +44,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/guides/n8n-clinic-booking-whatsapp-reminders`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/guides/n8n-ai-lead-scoring-gmail-autodrafter`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/guides/n8n-client-onboarding-google-drive-doc-chaser`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/guides/reduce-claude-code-cursor-token-costs`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/guides/free-claude-md-cursor-rules-nextjs-supabase`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/guides/nextjs-16-multi-provider-ai-saas`,
       lastModified: currentDate,
       changeFrequency: 'monthly',

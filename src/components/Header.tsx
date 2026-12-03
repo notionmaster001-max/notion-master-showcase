@@ -38,18 +38,18 @@ export const Header: React.FC = () => {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6 text-xs font-medium text-zinc-600">
+        <nav className="hidden md:flex items-center gap-5 text-xs font-medium text-zinc-600">
           <Link href="/store" className="text-zinc-950 font-semibold hover:text-zinc-700 transition">
             Products Store
           </Link>
           <Link href="/services" className="hover:text-zinc-950 transition">
             Services
           </Link>
-          <Link href="/#work" className="hover:text-zinc-950 transition">
-            Proof of Work
-          </Link>
           <Link href="/freebies" className="hover:text-zinc-950 transition">
             Free Tools
+          </Link>
+          <Link href="/calculator" className="hover:text-zinc-950 transition">
+            AI Calculator
           </Link>
           <Link href="/guides" className="hover:text-zinc-950 transition">
             Guides

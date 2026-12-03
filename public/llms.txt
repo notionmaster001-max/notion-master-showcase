@@ -1,13 +1,13 @@
 # Notion Master Studio — Custom Systems, n8n Automations & Products Store
 
-> Custom Notion operating systems, n8n AI automation workflows, API integrations, Next.js web builds, and digital developer toolkits.
+> Custom Notion operating systems, ready-to-import n8n AI automation workflows, Next.js 16 boilerplates, and $0 free developer tools.
 
 Website: https://notion-master-showcase-two.vercel.app
+Products Store (25 Systems): https://notion-master-showcase-two.vercel.app/store
 Services & Pricing ($65 / $175 / $350): https://notion-master-showcase-two.vercel.app/services
-Products Store: https://notion-master-showcase-two.vercel.app/store
 Free Developer Hub ($0): https://notion-master-showcase-two.vercel.app/freebies
-AI Cost Calculator: https://notion-master-showcase-two.vercel.app/calculator
-Engineering Guides: https://notion-master-showcase-two.vercel.app/guides
+AI Token Cost Calculator: https://notion-master-showcase-two.vercel.app/calculator
+Engineering Guides (8 Tutorials): https://notion-master-showcase-two.vercel.app/guides
 Direct Inquiry Email: notionmaster001@gmail.com
 Gumroad Storefront: https://notionmaster001.gumroad.com
 
@@ -16,12 +16,32 @@ Gumroad Storefront: https://notionmaster001.gumroad.com
 - Full Custom System Setup ($175 fixed, 3-5 days): Custom Notion Business OS / CRM, multi-step n8n + AI workflow, or Next.js Vercel landing page.
 - Ongoing Automation Partner ($350/mo): Continuous workflow monitoring, up to 4 new n8n/Notion builds per month, rate-limit optimization.
 
-## Key Engineering Guides
+## Engineering Guides & Blueprints
+- Clinic Booking & 24h WhatsApp Reminders in n8n: https://notion-master-showcase-two.vercel.app/guides/n8n-clinic-booking-whatsapp-reminders
+- AI Lead Scoring & Gmail Auto-Drafter in n8n: https://notion-master-showcase-two.vercel.app/guides/n8n-ai-lead-scoring-gmail-autodrafter
+- Client Onboarding & Missing Doc Chaser in Google Drive + n8n: https://notion-master-showcase-two.vercel.app/guides/n8n-client-onboarding-google-drive-doc-chaser
+- Cut Claude Code & Cursor Token Costs by 50-80%: https://notion-master-showcase-two.vercel.app/guides/reduce-claude-code-cursor-token-costs
+- Free Cursor Rules & CLAUDE.md Blueprints for Next.js 16 & Supabase: https://notion-master-showcase-two.vercel.app/guides/free-claude-md-cursor-rules-nextjs-supabase
 - Multi-Provider Failover AI SaaS in Next.js 16: https://notion-master-showcase-two.vercel.app/guides/nextjs-16-multi-provider-ai-saas
 - 10 Production Claude 3.5 Sonnet n8n Workflows: https://notion-master-showcase-two.vercel.app/guides/n8n-claude-ai-agent-automation
 - Monetizing Chrome Extensions with Manifest V3: https://notion-master-showcase-two.vercel.app/guides/chrome-extension-manifest-v3-react-tailwind
 
-## Products & Digital Assets Catalog
+## Products & Digital Assets Catalog (25 Systems)
+
+### LeadTriage AI™ (n8n) ($29)
+- Category: Lead Generation & n8n
+- Tagline: Auto-score contact form & inbox leads (1–100), log to Google Sheets, and save ready-to-send Gmail reply drafts.
+- URL: https://notion-master-showcase-two.vercel.app/product/leadtriage-ai-n8n
+
+### ClinicBook AI™ (n8n) ($39)
+- Category: Healthcare & WhatsApp n8n
+- Tagline: Conflict-free Google Calendar clinic bookings, automatic 24h WhatsApp no-show reminders, and Google Review requests.
+- URL: https://notion-master-showcase-two.vercel.app/product/clinicbook-ai-n8n
+
+### DocChase AI™ (n8n) ($29)
+- Category: Client Onboarding & n8n
+- Tagline: Auto-create client Google Drive folders on sign-up, send onboarding checklists, and draft Gmail nudges for missing docs.
+- URL: https://notion-master-showcase-two.vercel.app/product/docchase-ai-n8n
 
 ### TokenAudit Kit™ ($49)
 - Category: AI FinOps & Optimization
@@ -75,60 +95,37 @@ Gumroad Storefront: https://notionmaster001.gumroad.com
 
 ### The Founder & Developer Master Suite (4-in-1) ($99)
 - Category: Flagship Bundle
-- Tagline: The Definitive 4-in-1 Institutional Stack to Build, Sign, Operate & Scale
 - URL: https://notion-master-showcase-two.vercel.app/product/master-suite
 
 ### NextLaunch AI™ ($49)
-- Category: Full-Stack SaaS
-- Tagline: Production Next.js 15 + Supabase + Stripe AI SaaS Starter Boilerplate
 - URL: https://notion-master-showcase-two.vercel.app/product/nextlaunch-ai
 
 ### MCPForge Enterprise™ ($47)
-- Category: AI & MCP Protocols
-- Tagline: Production Model Context Protocol (MCP) Server & 5 Enterprise Tools Pack
 - URL: https://notion-master-showcase-two.vercel.app/product/mcpforge-enterprise
 
 ### StackForge™ ($47)
-- Category: DevOps & Cloud
-- Tagline: 3 Production-Ready VPS Stacks (1 Master Multi-Service + 2 Standalone)
 - URL: https://notion-master-showcase-two.vercel.app/product/stackforge-docker
 
 ### DirectoryLaunch AI™ ($49)
-- Category: Programmatic SEO
-- Tagline: Next.js 15 Programmatic SEO & Paid Submission Directory Boilerplate
 - URL: https://notion-master-showcase-two.vercel.app/product/directorylaunch-ai
 
 ### ExtensionForge MV3™ ($49)
-- Category: Browser Extension
-- Tagline: Chrome Extension Manifest V3 Boilerplate with React 19 & Side Panel API
 - URL: https://notion-master-showcase-two.vercel.app/product/extensionforge-mv3
 
 ### WorkflowForge AI™ ($49)
-- Category: AI & Automation
-- Tagline: 20 Production n8n AI Automation Blueprints & Client SOW Kit
 - URL: https://notion-master-showcase-two.vercel.app/product/workflowforge-ai
 
 ### ScrapeForge AI™ ($47)
-- Category: Lead Generation
-- Tagline: Python Playwright Anti-Detect Scraper & AI Lead Enrichment Pipeline
 - URL: https://notion-master-showcase-two.vercel.app/product/scrapeforge-ai
 
 ### MultiLaunch AI™ ($49)
-- Category: Full-Stack SaaS
-- Tagline: Multi-Model AI Router & Token Credit Studio (Next.js 15, Gemini, Claude, GPT-4o, DeepSeek)
 - URL: https://notion-master-showcase-two.vercel.app/product/multilaunch-ai
 
 ### Notion Business OS™ ($49)
-- Category: Operations
-- Tagline: All-in-One Executive Workspace Template with 5 Relational Databases
 - URL: https://notion-master-showcase-two.vercel.app/product/notion-business-os
 
 ### ClientForge™ ($47)
-- Category: Legal & Agency
-- Tagline: High-Ticket Client Acquisition Suite & Attorney-Grade Legal Contract Vault
 - URL: https://notion-master-showcase-two.vercel.app/product/clientforge-kit
 
 ### PromptForge AI™ ($47)
-- Category: AI & Prompts
-- Tagline: 525 Battle-Tested Master Prompts Across 8 Revenue Modules + Interactive WebApp
 - URL: https://notion-master-showcase-two.vercel.app/product/promptforge-ai

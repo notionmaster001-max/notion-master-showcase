@@ -5,9 +5,9 @@ import { ServicesClient } from '../../components/ServicesClient';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Custom Notion CRM, n8n Workflows & Automation Services — Notion Master Studio',
+  title: 'Hire Notion & n8n Automation Engineer ($65–$350) | NM Studio',
   description:
-    'Fixed-scope Notion Business OS setups ($175), n8n webhook & API workflow fixes ($65), Zapier-to-n8n migrations, and monthly automation retainers ($350/mo).',
+    'Book fixed-scope Notion Business OS setups ($175), n8n webhook & API workflow fixes ($65), Zapier-to-n8n migrations, and monthly retainers ($350/mo).',
   keywords: [
     'hire n8n developer',
     'custom notion crm setup',
