@@ -102,10 +102,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onOpenDetails
 
         {/* Footer Actions */}
         <div className="border-t border-zinc-100 pt-2 sm:pt-3 flex items-center justify-between gap-1 mt-auto">
-          <div className="flex items-baseline gap-1">
+          <div className="flex items-baseline gap-1.5">
             <span className="text-xs sm:text-sm font-semibold text-zinc-950">
-              {product.price === 0 ? 'Free' : product.formattedPrice}
+              {product.price === 0 ? 'Free' : (product.discountPrice || product.formattedPrice)}
             </span>
+            {product.price > 0 && product.discountPrice && product.discountPrice !== product.formattedPrice && (
+              <span className="text-[10px] sm:text-xs text-zinc-400 line-through">
+                {product.formattedPrice}
+              </span>
+            )}
           </div>
 
           <div className="flex items-center gap-1">

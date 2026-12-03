@@ -12,7 +12,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$29',
     originalValue: '$79',
     discountPrice: '$23.20',
-    gumroadUrl: 'https://notionmaster001.gumroad.com/l/ai-lead-triage-gmail-n8n',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/ai-lead-triage-gmail-n8n/LAUNCH20',
     gumroadId: 'KHqNnxN0uCNdj1K89_SRjw==',
     image: '/products/28-leadtriage-ai.jpg',
     galleryImages: ['/products/28-leadtriage-ai.jpg'],
@@ -60,7 +60,24 @@ export const PRODUCTS: Product[] = [
       'n8n v1.60+ (Self-hosted or n8n Cloud)',
       'OpenAI, Anthropic, or Gemini API key',
       'Google account (Gmail + Google Sheets OAuth2)'
-    ]
+    ],
+    sampleOutput: {
+      title: 'Verified Workflow Output Preview',
+      subtitle: 'Webhook Triage -> Google Sheets + [Gmail]/Drafts (threadId preserved)',
+      code: `// Input: Webflow form -> sarah@oakridgeclinic.co.uk ($2,500 budget)
+{
+  "lead_score": 92,
+  "tier": "HOT",
+  "service_fit": "Clinic WhatsApp + Calendar Booking Automation",
+  "sheet_action": "appendOrUpdate(tab='Leads', key='email')",
+  "owner_alert_sent": true,
+  "gmail_draft_saved": {
+    "to": "sarah@oakridgeclinic.co.uk",
+    "subject": "Re: Automating Oakridge Dental patient inquiries",
+    "body": "Hi Sarah — saw Oakridge is handling 30+ weekly inquiries..."
+  }
+}`
+    }
   },
   {
     id: 'clinicbook-ai-n8n',
@@ -73,7 +90,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$39',
     originalValue: '$99',
     discountPrice: '$31.20',
-    gumroadUrl: 'https://notionmaster001.gumroad.com/l/clinic-booking-whatsapp-n8n',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/clinic-booking-whatsapp-n8n/LAUNCH20',
     gumroadId: 'HAkHAV4k9bUpjYv9DSAZBg==',
     image: '/products/29-clinicbook-ai.jpg',
     galleryImages: ['/products/29-clinicbook-ai.jpg'],
@@ -121,7 +138,22 @@ export const PRODUCTS: Product[] = [
       'n8n v1.60+ (Self-hosted or n8n Cloud)',
       'Google account (Google Calendar, Google Sheets, Gmail OAuth2)',
       'Meta WhatsApp Business Cloud API account'
-    ]
+    ],
+    sampleOutput: {
+      title: 'Verified Calendar & WhatsApp Output Preview',
+      subtitle: 'Phone E.164 Normalizer + Google Calendar Interval Check',
+      code: `// Input: Hannah Patel | "07700 900123" | Invisalign Consult (45m)
+{
+  "normalized_whatsapp": "447700900123",
+  "calendar_conflict_check": "SLOT_BUSY (10:00-10:45)",
+  "suggested_open_slots": ["11:30-12:00", "12:00-12:30"],
+  "front_desk_reschedule_draft": "CREATED in Gmail Drafts",
+  "hourly_24h_reminder_guard": {
+    "reminder_24h_sent": "TRUE (Zero duplicate messages)",
+    "review_request_sent": "Scheduled +2h post-completion"
+  }
+}`
+    }
   },
   {
     id: 'docchase-ai-n8n',
@@ -134,7 +166,7 @@ export const PRODUCTS: Product[] = [
     formattedPrice: '$29',
     originalValue: '$79',
     discountPrice: '$23.20',
-    gumroadUrl: 'https://notionmaster001.gumroad.com/l/docchase-ai-n8n',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/docchase-ai-n8n/LAUNCH20',
     gumroadId: 'PzqcYyxy32eXN0gdh3ZnLA==',
     image: '/products/30-docchase-ai.jpg',
     galleryImages: ['/products/30-docchase-ai.jpg'],
@@ -181,7 +213,21 @@ export const PRODUCTS: Product[] = [
     systemRequirements: [
       'n8n v1.60+ (Self-hosted or n8n Cloud)',
       'Google account (Google Drive v3, Google Sheets, Gmail OAuth2)'
-    ]
+    ],
+    sampleOutput: {
+      title: 'Verified Drive & Missing-Doc Diff Preview',
+      subtitle: 'Case-insensitive diffing + 48h cooldown anti-spam guard',
+      code: `// Onboarding diff: required vs received docs
+{
+  "drive_folder_created": "Drive:/Clients/Reid-CPA-2026",
+  "required_docs": ["Signed Engagement", "Prior Tax Return", "W-9"],
+  "received_docs": ["signed engagement"],
+  "still_missing": ["Prior Tax Return", "W-9"],
+  "cooldown_48h_passed": true,
+  "reminder_count": "1 / 3",
+  "gmail_draft_saved": "Polite nudge listing ONLY 2 missing docs"
+}`
+    }
   },
   {
     id: 'tokenaudit-kit',

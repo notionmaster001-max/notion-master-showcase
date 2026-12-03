@@ -28,6 +28,11 @@ export interface Product {
   metaDescription?: string;
   seoKeywords?: string[];
   faqs?: { question: string; answer: string }[];
+  sampleOutput?: {
+    title: string;
+    subtitle: string;
+    code: string;
+  };
 }
 
 export type CategoryFilter = 'all' | 'saas' | 'automation' | 'agency' | 'growth' | 'bundle' | 'gaming';

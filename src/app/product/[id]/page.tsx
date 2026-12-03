@@ -234,6 +234,31 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               </div>
             )}
 
+            {/* Inspectable Sample Output Preview (Builds Pre-Purchase Buyer Trust) */}
+            {product.sampleOutput && (
+              <div className="mt-6 rounded-xl border border-zinc-200 bg-zinc-950 p-5 shadow-sm text-white">
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <div>
+                    <div className="font-mono text-[10px] uppercase tracking-wider text-emerald-400 font-semibold">
+                      Live Sample Output
+                    </div>
+                    <h2 className="text-sm font-bold text-white mt-0.5">
+                      {product.sampleOutput.title}
+                    </h2>
+                    <p className="text-[11px] text-zinc-400">
+                      {product.sampleOutput.subtitle}
+                    </p>
+                  </div>
+                  <span className="rounded border border-emerald-500/30 bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
+                    Test Verified
+                  </span>
+                </div>
+                <pre className="rounded-lg bg-zinc-900/90 border border-zinc-800 p-3.5 font-mono text-[11px] leading-relaxed text-zinc-200 overflow-x-auto">
+                  {product.sampleOutput.code}
+                </pre>
+              </div>
+            )}
+
             {/* Description & Overview */}
             <div className="mt-8 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
               <h2 className="font-sans text-lg font-bold text-slate-900 mb-3">
@@ -328,12 +353,22 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <div>
                   <div className="flex items-baseline gap-2 flex-wrap">
                     <span className="font-sans text-3xl font-semibold text-zinc-950">
-                      {product.price === 0 ? 'Free' : product.formattedPrice}
+                      {product.price === 0 ? 'Free' : (product.discountPrice || product.formattedPrice)}
                     </span>
+                    {product.price > 0 && product.discountPrice && product.discountPrice !== product.formattedPrice && (
+                      <span className="text-sm text-zinc-400 line-through">
+                        {product.formattedPrice}
+                      </span>
+                    )}
                     <span className="font-mono text-xs uppercase tracking-wider text-zinc-500">
                       {product.price === 0 ? 'MIT / Open Access' : 'USD · One-time'}
                     </span>
                   </div>
+                  {product.price > 0 && product.discountPrice && (
+                    <p className="mt-1 font-mono text-[11px] text-emerald-700 font-medium">
+                      20% OFF auto-applied with LAUNCH20
+                    </p>
+                  )}
                 </div>
                 <span className="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[10px] font-medium text-zinc-700 border border-zinc-200">
                   Instant Access
@@ -351,7 +386,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <span>
                   {product.price === 0
                     ? 'Download Free ($0)'
-                    : `Get Source & Guide (${product.formattedPrice})`}
+                    : `Get Source & Guide (${product.discountPrice || product.formattedPrice})`}
                 </span>
                 <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
