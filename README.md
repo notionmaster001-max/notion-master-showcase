@@ -1,7 +1,7 @@
 # 🏛️ Notion Master Studio — Official Engineering Showcase & Digital Asset Portal
 
 > **Institutional Software Boilerplates, Chrome MV3 Extensions & Commercial Digital Toolkits**  
-> *Live Showcase:* [notion-master-showcase.vercel.app](https://notion-master-showcase.vercel.app) · *Official Storefront:* [notionmaster001.gumroad.com](https://notionmaster001.gumroad.com)
+> *Live Showcase:* [notion-master-showcase-two.vercel.app](https://notion-master-showcase-two.vercel.app) · *Official Storefront:* [notionmaster001.gumroad.com](https://notionmaster001.gumroad.com)
 
 ---
 
