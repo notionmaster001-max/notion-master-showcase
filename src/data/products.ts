@@ -2,6 +2,188 @@ import { Product } from '../types';
 
 export const PRODUCTS: Product[] = [
   {
+    id: 'leadtriage-ai-n8n',
+    num: '29',
+    name: 'LeadTriage AI™ (n8n)',
+    tagline: 'Auto-score contact form & inbox leads (1–100), log to Google Sheets, and save ready-to-send Gmail reply drafts.',
+    category: 'automation',
+    categoryLabel: 'Lead Generation & n8n',
+    price: 29,
+    formattedPrice: '$29',
+    originalValue: '$79',
+    discountPrice: '$23.20',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/ai-lead-triage-gmail-n8n',
+    gumroadId: 'KHqNnxN0uCNdj1K89_SRjw==',
+    image: '/products/28-leadtriage-ai.jpg',
+    galleryImages: ['/products/28-leadtriage-ai.jpg'],
+    version: 'v1.0 Production Kit',
+    folder: '25-ai-lead-triage-gmail-autodrafter',
+    badge: 'n8n Lead Scorer',
+    rating: 4.9,
+    reviewsCount: 14,
+    techStack: [
+      'n8n v1.60+',
+      'OpenAI GPT-4o-mini / Claude / Gemini',
+      'Gmail Drafts API',
+      'Google Sheets OAuth2',
+      'Webhook Spam Filter',
+      'Hot Lead Email Alerts'
+    ],
+    deliverables: [
+      '01-webhook-lead-triage-gmail-autodrafter.json (Form & Webhook capture + 1-100 AI score)',
+      '02-gmail-inbox-lead-triage-autodrafter.json (Inbox monitor + threaded Gmail Drafts)',
+      'sample-sheet-template.csv (14-column Google Sheets Leads starter)',
+      'sample-test-payloads.json (HOT, WARM, SPAM & OOO test payloads)',
+      'README.md 10-minute step-by-step setup guide'
+    ],
+    description: 'Stop losing warm leads in a crowded inbox. LeadTriage AI sits quietly behind your website forms and Gmail inbox: it blocks disposable/SEO spam, scores genuine leads 1–100 (HOT / WARM / COLD), deduplicates rows in Google Sheets, and saves warm, personalized Gmail Drafts for one-click human approval.',
+    highlights: [
+      '100% human-in-the-loop safety: saves drafts in [Gmail]/Drafts instead of blindly auto-sending AI emails',
+      'Supports Webflow, Framer, Typeform, Tally, WordPress, and custom JSON webhook forms',
+      'Filters noreply@, newsletters, receipts, and Out-of-Office auto-replies before spending AI tokens',
+      'Instant owner notification email for HOT leads (score >= 75)'
+    ],
+    metaTitle: 'LeadTriage AI™ — n8n AI Lead Scorer & Gmail Auto-Drafter (2 Workflows)',
+    metaDescription: 'Turn messy contact-form submissions and inbox inquiries into scored Google Sheet leads and ready-to-send Gmail Drafts in seconds using n8n.',
+    seoKeywords: ['n8n lead qualification', 'gmail auto drafter n8n', 'ai lead triage workflow', 'contact form to gmail draft'],
+    faqs: [
+      {
+        question: 'Does it auto-send AI emails directly to clients?',
+        answer: 'No. It saves polished, plain-text personalized replies inside [Gmail]/Drafts (preserving threadId) so you review and click Send in 5 seconds.'
+      },
+      {
+        question: 'Can I swap OpenAI for Claude or Gemini?',
+        answer: 'Yes. Both workflows use the standard n8n Chat Model node — swap OpenAI for Anthropic Claude or Google Gemini in two clicks.'
+      }
+    ],
+    systemRequirements: [
+      'n8n v1.60+ (Self-hosted or n8n Cloud)',
+      'OpenAI, Anthropic, or Gemini API key',
+      'Google account (Gmail + Google Sheets OAuth2)'
+    ]
+  },
+  {
+    id: 'clinicbook-ai-n8n',
+    num: '30',
+    name: 'ClinicBook AI™ (n8n)',
+    tagline: 'Conflict-free Google Calendar clinic bookings, automatic 24h WhatsApp no-show reminders, and Google Review requests.',
+    category: 'automation',
+    categoryLabel: 'Healthcare & WhatsApp n8n',
+    price: 39,
+    formattedPrice: '$39',
+    originalValue: '$99',
+    discountPrice: '$31.20',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/clinic-booking-whatsapp-n8n',
+    gumroadId: 'HAkHAV4k9bUpjYv9DSAZBg==',
+    image: '/products/29-clinicbook-ai.jpg',
+    galleryImages: ['/products/29-clinicbook-ai.jpg'],
+    version: 'v1.0 Production Kit',
+    folder: '26-clinic-booking-whatsapp-reminder-n8n',
+    badge: 'Clinic & WhatsApp',
+    rating: 4.9,
+    reviewsCount: 18,
+    techStack: [
+      'n8n v1.60+',
+      'Google Calendar Conflict Check',
+      'WhatsApp Business Cloud API',
+      'E.164 Phone Normalizer',
+      'Google Sheets Tracker',
+      'Error Trigger Alerts'
+    ],
+    deliverables: [
+      '01-instant-booking-intake-and-whatsapp-confirmation.json (Live calendar interval check + 2 free slot suggestions)',
+      '02-24h-noshow-reminder-and-review-followup.json (Hourly 24h WhatsApp reminders + post-visit Google Review loop)',
+      'appointments-sheet-template.csv (12-column Appointments starter)',
+      'sample-booking-payloads.json (Booking & calendar conflict test fixtures)',
+      'README.md 10-minute setup + Meta WhatsApp 24h template guide'
+    ],
+    description: 'Eliminate double-bookings and cut clinic no-shows automatically. Built for dental clinics, physiotherapy practices, medspas, salons, and local service businesses: checks live Google Calendar intervals, suggests free slots on conflicts, sends instant WhatsApp confirmations, and follows up 24h prior + post-visit for Google Reviews.',
+    highlights: [
+      'Real Google Calendar overlap protection with automatic 2x 30-min alternative slot suggestions',
+      'E.164 WhatsApp phone normalizer converts local formats cleanly for Meta Cloud API',
+      'Strict Sheet flags (reminder_24h_sent, review_request_sent) prevent duplicate messages',
+      'Built-in Error Trigger notifies clinic manager if any API request fails'
+    ],
+    metaTitle: 'ClinicBook AI™ — n8n Clinic Booking, Calendar Sync & WhatsApp Reminder Kit',
+    metaDescription: 'Turn static clinic forms into conflict-free Google Calendar bookings with automatic WhatsApp confirmations, 24h reminders, and Google Review requests.',
+    seoKeywords: ['n8n clinic booking', 'whatsapp appointment reminder n8n', 'google calendar conflict checker n8n', 'cut clinic no shows'],
+    faqs: [
+      {
+        question: 'What happens if the requested time slot is already booked?',
+        answer: 'Workflow 01 checks live Google Calendar events, finds up to 2 open 30-minute slots on the same day, and creates a front-desk reschedule draft automatically.'
+      },
+      {
+        question: 'Does it support different country phone formats?',
+        answer: 'Yes. Set DEFAULT_CC (44 UK, 1 US/CA, 971 UAE, 91 IN, etc.) once in the normalizer node to format local numbers into E.164 WhatsApp numbers.'
+      }
+    ],
+    systemRequirements: [
+      'n8n v1.60+ (Self-hosted or n8n Cloud)',
+      'Google account (Google Calendar, Google Sheets, Gmail OAuth2)',
+      'Meta WhatsApp Business Cloud API account'
+    ]
+  },
+  {
+    id: 'docchase-ai-n8n',
+    num: '31',
+    name: 'DocChase AI™ (n8n)',
+    tagline: 'Auto-create client Google Drive folders on sign-up, send onboarding checklists, and draft Gmail nudges for missing docs.',
+    category: 'agency',
+    categoryLabel: 'Client Onboarding & n8n',
+    price: 29,
+    formattedPrice: '$29',
+    originalValue: '$79',
+    discountPrice: '$23.20',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/docchase-ai-n8n',
+    gumroadId: 'PzqcYyxy32eXN0gdh3ZnLA==',
+    image: '/products/30-docchase-ai.jpg',
+    galleryImages: ['/products/30-docchase-ai.jpg'],
+    version: 'v1.0 Production Kit',
+    folder: '27-client-doc-chase-onboarding-n8n',
+    badge: 'Onboarding Autopilot',
+    rating: 4.8,
+    reviewsCount: 11,
+    techStack: [
+      'n8n v1.60+',
+      'Google Drive v3 API',
+      'Gmail Drafts Mode',
+      'Google Sheets Diffing',
+      '48h Anti-Spam Cooldown',
+      'Max 3 Reminder Cap'
+    ],
+    deliverables: [
+      '01-client-onboarding-drive-folder-and-checklist.json (Instant Drive folder + welcome checklist email)',
+      '02-daily-missing-doc-chaser-gmail-drafts.json (Daily required_docs vs received_docs diff + Gmail drafts)',
+      'onboarding-sheet-template.csv (12-column Onboarding tracker)',
+      'sample-onboarding-payloads.json (Ready-to-test client signup payloads)',
+      'README.md 10-minute setup guide'
+    ],
+    description: 'Stop manually creating Drive folders and chasing client PDFs over email. Built for accountants, bookkeepers, law firms, mortgage brokers, and agencies: DocChase AI creates a client Google Drive folder on sign-up, emails their checklist, and drafts polite Gmail follow-ups listing ONLY still-missing files.',
+    highlights: [
+      'Instant Google Drive v3 folder provisioning and Google Sheets checklist logging on client signup',
+      'Case-insensitive smart diffing compares required_docs vs received_docs before nudging',
+      'Anti-spam guardrails: built-in 48-hour cooldown + max 3 reminders cap + Gmail Drafts review',
+      'Ready to deploy in 10 minutes with CSV template and sample webhook payloads'
+    ],
+    metaTitle: 'DocChase AI™ — n8n Client Onboarding, Drive Folder & Missing Doc Chaser',
+    metaDescription: 'Automate client Google Drive folder setup, onboarding checklists, and polite missing-document Gmail Draft reminders with n8n.',
+    seoKeywords: ['n8n client onboarding', 'google drive automation n8n', 'missing document reminder workflow', 'accounting onboarding n8n'],
+    faqs: [
+      {
+        question: 'Will it spam clients who already sent some files?',
+        answer: 'No. Workflow 02 compares required_docs against received_docs, requests only remaining items, enforces a 48h cooldown, stops after 3 reminders, and saves messages as Gmail Drafts.'
+      },
+      {
+        question: 'Who is this built for?',
+        answer: 'Accountants, tax preparers, bookkeepers, law firms, mortgage brokers, and agencies that collect multi-file client onboarding packs.'
+      }
+    ],
+    systemRequirements: [
+      'n8n v1.60+ (Self-hosted or n8n Cloud)',
+      'Google account (Google Drive v3, Google Sheets, Gmail OAuth2)'
+    ]
+  },
+  {
     id: 'tokenaudit-kit',
     num: '27',
     name: 'TokenAudit Kit™',
