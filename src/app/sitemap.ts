@@ -44,6 +44,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/guides/freelancer-client-crm-income-tracker-notion`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/guides/n8n-clinic-booking-whatsapp-reminders`,
       lastModified: currentDate,
       changeFrequency: 'weekly',

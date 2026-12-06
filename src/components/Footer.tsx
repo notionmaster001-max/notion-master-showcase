@@ -59,9 +59,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             {/* Popular Kits */}
             <div className="md:col-span-3">
               <h3 className="text-[11px] font-semibold uppercase tracking-wider text-zinc-900">
-                n8n &amp; AI Kits
+                Notion &amp; n8n Kits
               </h3>
               <ul className="mt-3 space-y-2 text-xs text-zinc-600">
+                <li>
+                  <Link href="/product/freelancer-crm-income-tracker" className="hover:text-zinc-950 transition">
+                    Freelancer Client CRM (Notion)
+                  </Link>
+                </li>
                 <li>
                   <Link href="/product/leadtriage-ai-n8n" className="hover:text-zinc-950 transition">
                     LeadTriage AI™ (Gmail &amp; Sheets)
@@ -104,6 +109,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                 <li>
                   <Link href="/calculator" className="hover:text-zinc-950 transition">
                     AI Token Cost Calculator
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/guides/freelancer-client-crm-income-tracker-notion" className="hover:text-zinc-950 transition">
+                    Freelancer CRM &amp; 25% Tax Vault Guide
                   </Link>
                 </li>
                 <li>
@@ -191,7 +201,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             </div>
 
             <div className="text-right text-[11px] text-zinc-400">
-              © {new Date().getFullYear()} Notion Master Studio · Privacy-friendly analytics enabled.
+              © {new Date().getFullYear()} NotionMaster Studio · Notion Master Studio.
             </div>
           </div>
         </div>

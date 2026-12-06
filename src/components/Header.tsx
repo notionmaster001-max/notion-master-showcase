@@ -26,7 +26,7 @@ export const Header: React.FC = () => {
           </div>
           <div className="min-w-0">
             <span className="block text-xs sm:text-sm font-semibold tracking-tight text-zinc-950 truncate">
-              Notion Master Studio
+              NotionMaster Studio
             </span>
             <p className="hidden sm:block text-[11px] text-zinc-500">
               Automation, Notion Systems &amp; Web Engineering

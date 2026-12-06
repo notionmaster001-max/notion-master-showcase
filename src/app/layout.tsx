@@ -5,10 +5,15 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://notion-master-showcase-two.vercel.app"),
-  title: "Notion Systems, n8n Automations & Next.js Kits | NM Studio",
+  title: "NotionMaster Studio — Notion CRM Systems, n8n Automations & Next.js Kits",
   description:
-    "Custom Notion CRMs, ready-to-import n8n AI workflows, and Next.js 16 SaaS kits. Grab $0 free developer tools or book fixed-scope builds from $65.",
+    "NotionMaster Studio (Notion Master): Custom Notion CRMs like Freelancer Client CRM & Income Tracker, ready-to-import n8n AI workflows, and Next.js 16 kits.",
   keywords: [
+    "NotionMaster",
+    "NotionMaster Studio",
+    "Notion Master Studio",
+    "notionmaster001",
+    "Freelancer Client CRM Notion template",
     "n8n workflow templates",
     "custom notion crm system",
     "n8n whatsapp appointment reminder",
@@ -31,7 +36,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Notion Systems, n8n Automations & Next.js Kits | NM Studio",
+    title: "NotionMaster Studio — Notion CRM Systems, n8n Automations & Next.js Kits",
     description:
       "Ready-to-import n8n AI workflows, Notion Business OS templates, free developer utilities, and custom automation services.",
     url: "https://notion-master-showcase-two.vercel.app",

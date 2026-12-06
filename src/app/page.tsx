@@ -22,7 +22,8 @@ export default function Home() {
   const jsonLdOrg = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    name: 'Notion Master Studio',
+    name: 'NotionMaster Studio',
+    alternateName: ['NotionMaster', 'Notion Master', 'Notion Master Studio', 'NotionMaster001', 'NM Studio'],
     url: 'https://notion-master-showcase-two.vercel.app',
     email: 'notionmaster001@gmail.com',
     sameAs: [
@@ -30,13 +31,14 @@ export default function Home() {
       'https://notionmaster001.gumroad.com',
     ],
     description:
-      'Custom Notion operating systems, n8n workflow automation, API integrations, and production Next.js web builds.',
+      'NotionMaster Studio builds custom Notion operating systems, Freelancer CRM templates, n8n workflow automation, API integrations, and production Next.js web builds.',
   };
 
   const jsonLdWebSite = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Notion Master Studio',
+    name: 'NotionMaster Studio',
+    alternateName: ['NotionMaster', 'Notion Master', 'Notion Master Studio'],
     url: 'https://notion-master-showcase-two.vercel.app',
   };
 
@@ -60,7 +62,7 @@ export default function Home() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-[10px] sm:text-[11px] font-medium tracking-wide text-zinc-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                <span>NOTION SYSTEMS · N8N AUTOMATION · NEXT.JS</span>
+                <span>NOTIONMASTER STUDIO · NOTION SYSTEMS · N8N · NEXT.JS</span>
               </div>
 
               <h1 className="mt-4 sm:mt-5 text-[28px] leading-[1.14] font-semibold tracking-tight text-zinc-950 sm:text-5xl lg:text-6xl lg:leading-[1.08]">
@@ -68,7 +70,7 @@ export default function Home() {
               </h1>
 
               <p className="mt-3.5 sm:mt-5 text-sm sm:text-lg leading-relaxed text-zinc-600 max-w-2xl">
-                We help agencies, clinics, founders, and solo operators replace repetitive manual work with reliable Notion workspaces, API-to-Airtable pipelines, and fast web tools—delivered with full source ownership.
+                At NotionMaster Studio (Notion Master), we help agencies, clinics, founders, and freelancers replace repetitive manual work with flagship Notion CRM templates, n8n AI pipelines, and fast web tools—with full source ownership.
               </p>
 
               {/* Full-width Crisp Mobile CTAs + Direct Products Store Button */}

@@ -7,7 +7,7 @@ import { Header } from '../../components/Header';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Free n8n Workflows, Cursor Rules & CLAUDE.md ($0) | NM Studio',
+  title: 'Free n8n Workflows, Cursor Rules & CLAUDE.md ($0) | NotionMaster Studio',
   description: 'Download 100% free n8n AI agent workflows, Cursor rules, Claude.md system prompts, and OpenAPI-to-MCP tools with commercial license.',
   keywords: [
     'free n8n workflows',

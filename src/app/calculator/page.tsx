@@ -5,7 +5,7 @@ import { CalculatorClient } from '../../components/CalculatorClient';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Claude Code & Cursor Token Cost Calculator (Free) | NM Studio',
+  title: 'Claude Code & Cursor Token Cost Calculator (Free) | NotionMaster Studio',
   description:
     'Calculate your monthly Claude Code, Cursor, OpenAI, and DeepSeek API spend. Estimate prompt caching savings and detect token waste in seconds.',
   keywords: [

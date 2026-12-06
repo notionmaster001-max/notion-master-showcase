@@ -230,6 +230,88 @@ export const PRODUCTS: Product[] = [
     }
   },
   {
+    id: 'freelancer-crm-income-tracker',
+    num: '20',
+    name: 'Freelancer Client CRM & Income Tracker (Executive OS)',
+    tagline: '6 connected Notion databases for client pipeline, milestone sprints, billable hours, itemized invoicing, and auto 25% tax vault.',
+    category: 'agency',
+    categoryLabel: 'Notion CRM & Operations',
+    price: 19,
+    formattedPrice: '$19',
+    originalValue: '$39',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/freelancer-crm-income-tracker',
+    gumroadId: 'ZOD7pGliBIqZH6rEMMbBQQ==',
+    image: '/covers/freelancer-crm/notion-hero-cover.jpg',
+    galleryImages: [
+      '/covers/freelancer-crm/notion-hero-cover.jpg',
+      '/covers/freelancer-crm/01-freelancer-crm-main-cover.jpg',
+      '/covers/freelancer-crm/02-client-pipeline-crm-feature.jpg',
+      '/covers/freelancer-crm/03-sprint-kanban-hours-feature.jpg',
+      '/covers/freelancer-crm/04-cashflow-tax-vault-feature.jpg',
+      '/covers/freelancer-crm/05-all-in-one-desk-system.jpg'
+    ],
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/Freelancer-Client-CRM-Income-Tracker-41f677fed3a781ab98c9f492d377570c',
+    version: 'v2.0 Executive Notion OS',
+    folder: '20-freelancer-crm-income-tracker',
+    badge: '6-DB Notion OS',
+    rating: 4.9,
+    reviewsCount: 19,
+    techStack: [
+      'Notion Formula 2.0',
+      '6 Connected 2-Way Relational Databases',
+      'Automated 25% Tax Vault Formula',
+      'Visual Progress Bars & Overdue Urgency',
+      'Shareable 5-Section Client Portal Hub',
+      'MSA/SOW Contract & 4-Step Collection Playbooks'
+    ],
+    deliverables: [
+      '1-Click Notion Master Template Duplication Link (all 6 relational databases pre-wired)',
+      'Shareable Client Portal Template (Scope Boundaries, Milestone Checklists, Deliverables Vault & Billing Schedule)',
+      'Proposal & Scope of Work (SOW) Contract Engine with 2-revision lock & 50/25/25 milestones',
+      '4-Step Overdue Invoicing Escalation Swipe Files (Day +1 to Day +30 Legal Demand)',
+      '6 CSV Archive Backups + FORMULA-2.0-GUIDE.md reference manual'
+    ],
+    description: 'Stop juggling spreadsheets, lost invoices, and unexpected tax bills. Freelancer Client CRM & Income Tracker is a clean, relational Notion operating system built by NotionMaster Studio that connects Leads → Projects → Billable Hours → Itemized Invoices → 25% Auto Tax Reserve in one executive dashboard.',
+    highlights: [
+      '6 two-way linked Notion databases with zero broken relations or orphan calculations',
+      'Auto-calculated 25% Tax Reserve, Net Take-Home, Open Balance ($), Line-Item Match & Deadline Health formulas',
+      'Includes a complete 5-section shareable Client Portal Hub so clients see progress without accessing your private books',
+      'Clean 2x2 executive KPI bento layout with zero recurring monthly SaaS fees'
+    ],
+    metaTitle: 'Freelancer Client CRM & Income Tracker — Notion OS | NotionMaster Studio',
+    metaDescription: 'All-in-one Notion template for freelancers & solo agencies: 6 connected databases covering Client CRM, Sprint Delivery, Billable Hours, Invoicing, and Auto 25% Tax Vault.',
+    seoKeywords: [
+      'freelancer client crm notion template',
+      'notion invoice tracker 25% tax vault',
+      'notionmaster freelancer crm',
+      'notion client portal template',
+      'freelance income tracker notion'
+    ],
+    faqs: [
+      {
+        question: 'What databases are inside Freelancer Client CRM & Income Tracker?',
+        answer: 'It connects 6 two-way databases: Clients & CRM Directory, Projects & Sprints Board, Task & Billable Hours Engine, Invoices & Cash Receivables, Invoice Line-Item Tracker & Calculator, and Income Ledger & 25% Tax Vault.'
+      },
+      {
+        question: 'Does the 25% Tax Reserve and Net Take-Home calculate automatically?',
+        answer: 'Yes. Whenever you log a settled client payout and payment fee in Income Ledger & 25% Tax Vault, Notion Formula 2.0 automatically computes your 25% Tax Reserve and true Net Take-Home.'
+      }
+    ],
+    systemRequirements: [
+      'Free or Paid Notion Account (Desktop, Web, iOS & Android)'
+    ],
+    sampleOutput: {
+      title: 'Live Relational Sync Architecture',
+      subtitle: 'Clients -> Projects -> Hours -> Invoices -> 25% Tax Vault',
+      code: `// Sample relational flow in NotionMaster Freelancer OS
+Client: "Veloce Studios" (Account Health: 🚨 Balance Due $3,500)
+  ├── Project: "Veloce 3D Interactive Landing Page" (■■■■■■□□□□ 60% · 🟢 On Track)
+  ├── Billable Hours: 8.5 hrs @ $135/hr = $1,147.50 rolled up to Project
+  ├── Invoice #1: "INV-2026-082 (50% Deposit)" -> $3,500 (✅ Settled · ✅ Matched)
+  └── Income Ledger: "TXN-1092" -> Gross $3,500 | 25% Tax Reserve $875 | Net $2,625`
+    }
+  },
+  {
     id: 'tokenaudit-kit',
     num: '27',
     name: 'TokenAudit Kit™',

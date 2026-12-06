@@ -5,8 +5,8 @@ import { Header } from '../../components/Header';
 import { Footer } from '../../components/Footer';
 
 export const metadata: Metadata = {
-  title: 'n8n, Next.js 16 & AI Automation Guides | NM Studio',
-  description: 'Step-by-step guides for n8n WhatsApp clinic reminders, Gmail lead scoring, Google Drive onboarding, Claude token optimization, and Next.js 16 AI SaaS.',
+  title: 'Notion CRM, n8n & AI Automation Guides | NotionMaster Studio',
+  description: 'Step-by-step guides by NotionMaster Studio for Freelancer Client CRM in Notion, n8n WhatsApp clinic reminders, Gmail lead scoring, and Next.js 16 AI SaaS.',
   keywords: [
     'next.js 16 ai saas guide',
     'n8n claude workflows tutorial',
@@ -27,6 +27,16 @@ export const metadata: Metadata = {
 };
 
 const GUIDES = [
+  {
+    slug: 'freelancer-client-crm-income-tracker-notion',
+    title: 'How to Run Your Freelance Business on a 6-Database Notion CRM & 25% Tax Vault',
+    tagline: 'Clients & CRM rollups, Visual Progress Bars, Billable Hours, Itemized Invoices, Shareable Client Portal Hub, and Auto 25% Tax Reserve.',
+    readTime: '6 min read',
+    category: 'Notion OS',
+    date: 'Notion Formula 2.0',
+    productLink: '/product/freelancer-crm-income-tracker',
+    productName: 'Freelancer Client CRM OS',
+  },
   {
     slug: 'n8n-clinic-booking-whatsapp-reminders',
     title: 'How to Build Clinic Booking & 24h WhatsApp Reminders in n8n',

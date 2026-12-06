@@ -6,7 +6,7 @@ import { Footer } from '../../components/Footer';
 import { PRODUCTS } from '../../data/products';
 
 export const metadata: Metadata = {
-  title: `${PRODUCTS.length} n8n Workflows, Notion CRMs & Next.js Kits | Store`,
+  title: `${PRODUCTS.length} Notion CRMs, n8n Workflows & Next.js Kits | NotionMaster Studio`,
   description: `Browse ${PRODUCTS.length} ready-to-import n8n automations, Notion Business OS templates, Next.js 16 SaaS kits, and $0 free developer tools.`,
   alternates: {
     canonical: 'https://notion-master-showcase-two.vercel.app/store',
