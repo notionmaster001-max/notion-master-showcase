@@ -312,6 +312,293 @@ Client: "Veloce Studios" (Account Health: 🚨 Balance Due $3,500)
     }
   },
   {
+    id: 'personal-finance-os-notion',
+    num: '32',
+    name: 'Personal Finance OS (Executive Wealth & Cashflow System)',
+    tagline: '9 connected Notion databases for live Net Worth snapshots, 50/30/20 budgets, Snowball/Avalanche debt payoff, subscriptions audit, and sinking funds.',
+    category: 'agency',
+    categoryLabel: 'Notion Finance OS',
+    price: 19,
+    formattedPrice: '$19',
+    originalValue: '$49',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/personal-finance-os-notion',
+    gumroadId: 'Fh_HRgbOihP0R6PaqU9o5Q==',
+    image: '/covers/personal-finance/store-cover.jpg',
+    galleryImages: [
+      '/covers/personal-finance/store-cover.jpg',
+      '/covers/personal-finance/notion-hero-cover.jpg'
+    ],
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781349635e131f22623ee',
+    version: 'v2.0 Executive Notion OS',
+    folder: '21-personal-finance-os',
+    badge: '9-DB Wealth OS',
+    rating: 4.9,
+    reviewsCount: 16,
+    techStack: [
+      'Notion Formula 2.0',
+      '9 Connected 2-Way Relational Databases',
+      'Live Net Worth Formula Engine',
+      '50/30/20 Monthly Budget Health Alerts',
+      'Snowball vs Avalanche Debt Priority',
+      'Subscription Bleed-Killer & Sinking Funds'
+    ],
+    deliverables: [
+      '1-Click Notion Master Template Duplication Link (9 connected databases pre-wired)',
+      '3 Financial Playbooks: Subscription Audit Matrix, Debt Strategy Guide & Monthly Ritual',
+      'Pre-reconciled 2026 sample wealth data ($108,479.75 Net Worth snapshot ready to inspect)',
+      '9 Offline CSV Database Backups + FORMULA-2.0-GUIDE.md reference manual'
+    ],
+    description: 'Stop managing Net Worth, 50/30/20 budgets, credit card debt, and sinking funds in fragmented spreadsheets. Personal Finance OS unites 9 connected Notion databases with Formula 2.0 calculations so every transaction, asset, and liability reconciles cleanly in one dashboard.',
+    highlights: [
+      'Live Net Worth formula (Cash + Retirement + Investments - Total Debt) reconciled across Accounts & Debt Engine',
+      '50/30/20 Monthly Budget Categories + Variance Engine with automatic Remaining ($) and Budget Health flags',
+      'Snowball & Avalanche Debt Payoff Engine computing APR priority and Est. Months to Payoff',
+      'Subscription Bleed-Killer tracking Annualized Cost ($) plus Sinking Funds visual progress meters'
+    ],
+    metaTitle: 'Personal Finance OS — 9-DB Notion Wealth & Budget Tracker | NotionMaster Studio',
+    metaDescription: 'Complete Personal Finance Notion template: 9 connected databases for Net Worth snapshots, 50/30/20 budgets, Avalanche debt payoff, subscriptions & sinking funds.',
+    seoKeywords: [
+      'personal finance notion template',
+      'notion net worth tracker',
+      '50 30 20 budget notion template',
+      'debt snowball avalanche notion'
+    ],
+    faqs: [
+      {
+        question: 'Can I switch the currency from USD ($) to EUR, GBP, or INR?',
+        answer: 'Yes. In Notion, click any currency column header -> Edit Property -> Number Format and select your preferred currency symbol.'
+      },
+      {
+        question: 'What playbooks are included inside the workspace?',
+        answer: 'Three dedicated subpages: Subscription Audit & Bleed Killer Matrix, Debt Snowball vs. Avalanche Payoff Command, and Monthly Financial Retrospective & Net Worth Audit.'
+      }
+    ],
+    systemRequirements: [
+      'Free or Paid Notion Account (Desktop, Web, iOS & Android)'
+    ],
+    sampleOutput: {
+      title: 'Verified Relational Net Worth Sync',
+      subtitle: 'Accounts + Debts -> Net Worth Snapshots + 50/30/20 Cashflow',
+      code: `// Sample reconciled wealth snapshot in Personal Finance OS
+Liquid & HYSA:   $39,770.25 (Checking + Emergency + Travel Sinking)
+Investments:     $111,200.00 (Roth IRA $42.3k + VOO $68.9k)
+Total Debt:      $42,490.50  (4 accounts · Avalanche APR 21.99% flagged)
+Net Worth Formula: $108,479.75 (Nov 2026 | +$4,179.75 MoM)`
+    }
+  },
+  {
+    id: 'youtube-creator-production-os',
+    num: '33',
+    name: 'YouTube & Creator Production OS (Studio Command)',
+    tagline: '6 connected Notion databases for high-curiosity ideation, Hook Score sprints, brand sponsorship CRM, A/B packaging scorecards, and RPM analytics.',
+    category: 'agency',
+    categoryLabel: 'Notion Creator OS',
+    price: 19,
+    formattedPrice: '$19',
+    originalValue: '$49',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/youtube-creator-production-os',
+    gumroadId: 'gGp6pO9GgOO7IdMSxUSEQQ==',
+    image: '/covers/youtube-creator/store-cover.jpg',
+    galleryImages: [
+      '/covers/youtube-creator/store-cover.jpg',
+      '/covers/youtube-creator/notion-hero-cover.jpg'
+    ],
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781c1bdfbe584e712358e',
+    version: 'v2.0 Executive Notion OS',
+    folder: '22-youtube-creator-os',
+    badge: '6-DB Creator OS',
+    rating: 4.9,
+    reviewsCount: 15,
+    techStack: [
+      'Notion Formula 2.0',
+      '6 Connected Creator Studio Databases',
+      'Automated Viral Tier & Hook Scorer',
+      'AdSense + Sponsor Total Revenue & RPM',
+      'Title & Thumbnail A/B Packaging Matrix',
+      '100 Viral Hooks & Media Kit Playbooks'
+    ],
+    deliverables: [
+      '1-Click Notion Master Template Duplication Link (6 studio databases pre-wired)',
+      '100 Viral Hook Formulas Vault & Brand Sponsorship Rate Card / Media Kit Builder',
+      'Sponsorship Net Revenue Calculator (Gross Deal Value vs Agency Cut %)',
+      '6 Offline CSV Database Backups + FORMULA-2.0-GUIDE.md reference manual'
+    ],
+    description: 'Run your YouTube channel like a high-output media studio. YouTube & Creator Production OS connects your Idea Vault, Video Production Pipeline, Brand Sponsorship CRM, Packaging A/B Scorecard, and Channel Analytics & Revenue Log inside one unified workspace.',
+    highlights: [
+      'Two-way relations linking Video Projects <-> Brand Partners <-> Deal Calculator <-> Analytics',
+      'Automatic Formula 2.0 calculations for Viral Tier (9.0+ Hook), Packaging Viability Score, RPM ($) & Net Profit ($)',
+      'Tracks AdSense + Sponsor Total Revenue ($22,625 sample log) and 9.7% avg CTR side by side',
+      'Includes ready-to-use 100 Viral Hook Frameworks and tiered Sponsorship Rate Card SLA templates'
+    ],
+    metaTitle: 'YouTube & Creator Production OS — 6-DB Notion Studio | NotionMaster Studio',
+    metaDescription: 'Notion workspace for YouTubers & creators: 6 linked databases for video scripts, Kanban production, sponsor CRM, packaging A/B scorecards & RPM tracking.',
+    seoKeywords: [
+      'youtube notion template',
+      'creator production os notion',
+      'youtube sponsor crm notion',
+      'content calendar notion formula'
+    ],
+    faqs: [
+      {
+        question: 'Does it track both AdSense and Sponsorship deal payouts?',
+        answer: 'Yes. Channel Analytics & Revenue Log sums AdSense Rev + Sponsor Rev and computes RPM ($), while Sponsorship Net Revenue Calculator deducts agency fees automatically.'
+      }
+    ],
+    systemRequirements: [
+      'Free or Paid Notion Account (Desktop, Web, iOS & Android)'
+    ],
+    sampleOutput: {
+      title: 'Creator Studio Pipeline & Deal Flow',
+      subtitle: 'Ideas -> Video Sprint -> Packaging Scorecard -> Sponsors & RPM',
+      code: `// Connected studio workflow inside YouTube Creator OS
+Video: "I Tested Every Coding Agent" (Hook 9.5 -> 🔥 Elite Viral Potential)
+  ├── Brand Sponsor: Cursor / Anysphere ($5,000 · 50% Deposit Received)
+  ├── Packaging A/B Score: 9.2 Avg -> 🔥 S-Tier: Ship It!
+  └── Analytics Total Revenue: AdSense ($1,425–$4,340) + Sponsor Rev = RPM Auto`
+    }
+  },
+  {
+    id: 'wedding-planner-os-notion',
+    num: '34',
+    name: 'Wedding Planner OS (Master Event Command)',
+    tagline: '7 connected Notion databases for guest RSVPs, dietary tracking, Table 1-5 seating capacity, vendor balances, synchronized budgets & Day-Of timeline.',
+    category: 'agency',
+    categoryLabel: 'Notion Event OS',
+    price: 19,
+    formattedPrice: '$19',
+    originalValue: '$49',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/wedding-planner-os-notion',
+    gumroadId: 'T3636b1CtqmlC3B84jdZaw==',
+    image: '/covers/wedding-planner/store-cover.jpg',
+    galleryImages: [
+      '/covers/wedding-planner/store-cover.jpg',
+      '/covers/wedding-planner/notion-hero-cover.jpg'
+    ],
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a7815f8287ebb3bcc8dba3',
+    version: 'v2.0 Executive Notion OS',
+    folder: '23-wedding-planner-os',
+    badge: '7-DB Wedding OS',
+    rating: 5.0,
+    reviewsCount: 12,
+    techStack: [
+      'Notion Formula 2.0',
+      '7 Connected Wedding Operations Databases',
+      'Interactive Table Seating Capacity Formula',
+      'Vendor Balance Due & Budget Variance Sync',
+      '12-Month Countdown Priority Meter',
+      'Run Sheet & 50-Shot Photo Playbooks'
+    ],
+    deliverables: [
+      '1-Click Notion Master Template Duplication Link (7 relational databases pre-wired)',
+      'Master Seating Chart Matrix, Minute-by-Minute Run Sheet & 50-Shot Photography Checklist',
+      'DJ & Ceremony Music Master Cue Sheet (Confirmed + Do Not Play list)',
+      '7 Offline CSV Database Backups + FORMULA-2.0-GUIDE.md reference manual'
+    ],
+    description: 'Plan every wedding milestone without vendor surprises or seating chaos. Wedding Planner OS synchronizes guest RSVPs, meal/allergy notes, Table 1-5 seating capacities, vendor deposit schedules, master budget variances, and your wedding day timeline.',
+    highlights: [
+      'Two-way relations linking Vendors <-> Master Budget Allocation <-> Day-Of Master Timeline',
+      'Interactive Table Seating Capacity Engine auto-calculates Seats Available & Full/Open/Overcapacity flags',
+      'Reconciled Vendor Directory ($37,400 locked fees, $13,500 paid, $23,900 due) with Budget Variance alerts',
+      'Includes complete Minute-by-Minute Wedding Run Sheet, Photography Shot List & DJ Music Cue Sheet'
+    ],
+    metaTitle: 'Wedding Planner OS — 7-DB Notion Event & Budget Suite | NotionMaster Studio',
+    metaDescription: 'Luxury Wedding Planner Notion template: 7 connected databases for Guest RSVPs, seating tables, vendor balances, budget variance & Day-Of run sheets.',
+    seoKeywords: [
+      'wedding planner notion template',
+      'notion wedding rsvp seating chart',
+      'wedding budget tracker notion',
+      'wedding day run sheet notion'
+    ],
+    faqs: [
+      {
+        question: 'Are vendor deposits synced with the master budget tracker?',
+        answer: 'Yes. Vendor Directory links directly to Master Budget Allocation & Variance Engine and Day-Of Master Timeline so balances due and event slots stay aligned.'
+      }
+    ],
+    systemRequirements: [
+      'Free or Paid Notion Account (Desktop, Web, iOS & Android)'
+    ],
+    sampleOutput: {
+      title: 'Synchronized Wedding Operations Flow',
+      subtitle: 'Guests & Seating -> Vendors -> Budget Variance -> Day-Of Timeline',
+      code: `// Sample reconciled vendor & seating state in Wedding Planner OS
+Vendors Locked: $37,400 Total ($13,500 Deposits Paid · $23,900 Balance Due)
+Seating Engine: Tables 01-05 (Sweetheart, VIP Families, Friends & Colleagues)
+Budget Sync:    $43,500 Estimated across 6 synchronized categories
+Day-Of Flow:    09:00 AM Bridal Suite -> 04:00 PM Ceremony -> 10:30 PM Reception`
+    }
+  },
+  {
+    id: 'job-search-career-command-os',
+    num: '35',
+    name: 'Job Search & Career Command OS (High-Stakes Career Funnel)',
+    tagline: '6 connected Notion databases for target applications, company intel, referral CRM, interview debriefs, 11 STAR stories & Total Comp evaluator.',
+    category: 'agency',
+    categoryLabel: 'Notion Career OS',
+    price: 19,
+    formattedPrice: '$19',
+    originalValue: '$49',
+    gumroadUrl: 'https://notionmaster001.gumroad.com/l/job-search-career-command-os',
+    gumroadId: 'cMn1PWS87MdI8Tw6IRy21w==',
+    image: '/covers/job-career/store-cover.jpg',
+    galleryImages: [
+      '/covers/job-career/store-cover.jpg',
+      '/covers/job-career/notion-hero-cover.jpg'
+    ],
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781429f3cc8f37496ea48',
+    version: 'v2.0 Executive Notion OS',
+    folder: '24-job-search-career-tracker',
+    badge: '6-DB Career OS',
+    rating: 4.9,
+    reviewsCount: 18,
+    techStack: [
+      'Notion Formula 2.0',
+      '6 Connected Career War Room Databases',
+      'Annualized Year 1 Total Comp Formula',
+      'Pipeline Velocity Stage Automation',
+      '11-Story STAR Behavioral Bank',
+      '30-60-90 Plan & Negotiation Scripts'
+    ],
+    deliverables: [
+      '1-Click Notion Master Template Duplication Link (6 connected databases pre-wired)',
+      '11-Story STAR Behavioral Interview Bank spanning 5 core leadership competencies',
+      'Side-by-Side Total Compensation (TC) Evaluator + Offer Comparison Matrix',
+      '30-60-90 Day Executive Plan & Counter-Offer Negotiation Swipe Files + 6 CSV Backups'
+    ],
+    description: 'Treat your job search like an executive revenue pipeline. Connect warm referrals to target companies, capture interview debriefs in real time, rehearse 11 quantified STAR behavioral stories, and compare competing multi-component offers accurately.',
+    highlights: [
+      'Two-way relations connecting Applications <-> Companies <-> Warm Referrals <-> Interviews <-> TC Offers',
+      'Annualized Year 1 TC formula summing Base + Target Bonus + Sign-On + (4-Year Equity / 4) accurately',
+      '11 ready-to-customize STAR behavioral stories covering outages, architecture, pushback & leadership',
+      'Includes Cold InMail outreach scripts, 30-60-90 Day Impact Plan & Post-Offer Counter-Offer templates'
+    ],
+    metaTitle: 'Job Search & Career Command OS — Notion CRM & TC Evaluator | NotionMaster Studio',
+    metaDescription: 'High-stakes job search Notion OS: 6 linked databases covering applications pipeline, referrals, interview notes, 11 STAR stories & Total Compensation evaluator.',
+    seoKeywords: [
+      'job search notion template',
+      'interview tracker notion',
+      'star interview story bank notion',
+      'total compensation calculator notion'
+    ],
+    faqs: [
+      {
+        question: 'How does the Total Compensation (TC) Evaluator calculate Year 1 TC?',
+        answer: 'Formula 2.0 automatically sums Base Salary + Annual Target Bonus + Sign-on Bonus + (4-Year Equity Grant / 4), giving clean apples-to-apples offer leverage.'
+      }
+    ],
+    systemRequirements: [
+      'Free or Paid Notion Account (Desktop, Web, iOS & Android)'
+    ],
+    sampleOutput: {
+      title: 'Career Funnel & Comp Offer Leverage',
+      subtitle: 'Company Intel -> Referral -> Interview Debrief -> TC Offer Comparison',
+      code: `// Connected offer comparison in Job Search & Career Command OS
+Offer #1 (Stripe Inc):  $215k Base + $32.25k Bonus + $35k Sign-On + $80k/yr RSU = $362,250 TC
+Offer #2 (Vercel Inc):  $195k Base + $20k Bonus    + $25k Sign-On + $60k/yr RSU = $300,000 TC
+STAR Matrix:            11 Quantified Executive Stories (Confidence 5/5)`
+    }
+  },
+  {
     id: 'tokenaudit-kit',
     num: '27',
     name: 'TokenAudit Kit™',
