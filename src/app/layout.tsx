@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     images: ["https://notion-master-showcase-two.vercel.app/products/26-ai-saas-pro.jpg"],
   },
   verification: {
-    google: "googlea25a923901d92933",
+    google: ["googlea25a923901d92933", "hUk9rz_ONxLhHGPZ4zCPSa42fJ4BeOdYUSGQBnTM-CQ"],
   },
   category: "technology",
 };
