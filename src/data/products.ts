@@ -241,14 +241,14 @@ export const PRODUCTS: Product[] = [
     originalValue: '$39',
     gumroadUrl: 'https://notionmaster001.gumroad.com/l/freelancer-crm-income-tracker',
     gumroadId: 'ZOD7pGliBIqZH6rEMMbBQQ==',
-    image: '/covers/freelancer-crm/notion-hero-cover.jpg',
+    image: '/covers/freelancer-crm/00-thumbnail-square.jpg',
     galleryImages: [
-      '/covers/freelancer-crm/notion-hero-cover.jpg',
-      '/covers/freelancer-crm/01-freelancer-crm-main-cover.jpg',
-      '/covers/freelancer-crm/02-client-pipeline-crm-feature.jpg',
-      '/covers/freelancer-crm/03-sprint-kanban-hours-feature.jpg',
-      '/covers/freelancer-crm/04-cashflow-tax-vault-feature.jpg',
-      '/covers/freelancer-crm/05-all-in-one-desk-system.jpg'
+      '/covers/freelancer-crm/00-thumbnail-square.jpg',
+      '/covers/freelancer-crm/desktop-1.jpg',
+      '/covers/freelancer-crm/desktop-2.jpg',
+      '/covers/freelancer-crm/mobile-1.jpg',
+      '/covers/freelancer-crm/mobile-2.jpg',
+      '/covers/freelancer-crm/notion-hero-cover.jpg'
     ],
     liveDemoUrl: 'https://peridot-beanie-f98.notion.site/Freelancer-Client-CRM-Income-Tracker-41f677fed3a781ab98c9f492d377570c',
     version: 'v2.0 Executive Notion OS',
@@ -326,9 +326,13 @@ Client: "Veloce Studios" (Account Health: 🚨 Balance Due $3,500)
     image: '/covers/personal-finance/store-cover.jpg',
     galleryImages: [
       '/covers/personal-finance/store-cover.jpg',
+      '/covers/personal-finance/desktop-1.jpg',
+      '/covers/personal-finance/desktop-2.jpg',
+      '/covers/personal-finance/mobile-1.jpg',
+      '/covers/personal-finance/mobile-2.jpg',
       '/covers/personal-finance/notion-hero-cover.jpg'
     ],
-    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781349635e131f22623ee',
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/Personal-Finance-OS-41f677fed3a781349635e131f22623ee',
     version: 'v2.0 Executive Notion OS',
     folder: '21-personal-finance-os',
     badge: '9-DB Wealth OS',
@@ -401,9 +405,13 @@ Net Worth Formula: $108,479.75 (Nov 2026 | +$4,179.75 MoM)`
     image: '/covers/youtube-creator/store-cover.jpg',
     galleryImages: [
       '/covers/youtube-creator/store-cover.jpg',
+      '/covers/youtube-creator/desktop-1.jpg',
+      '/covers/youtube-creator/desktop-2.jpg',
+      '/covers/youtube-creator/mobile-1.jpg',
+      '/covers/youtube-creator/mobile-2.jpg',
       '/covers/youtube-creator/notion-hero-cover.jpg'
     ],
-    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781c1bdfbe584e712358e',
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/YouTube-Creator-Production-OS-41f677fed3a781c1bdfbe584e712358e',
     version: 'v2.0 Executive Notion OS',
     folder: '22-youtube-creator-os',
     badge: '6-DB Creator OS',
@@ -472,9 +480,13 @@ Video: "I Tested Every Coding Agent" (Hook 9.5 -> 🔥 Elite Viral Potential)
     image: '/covers/wedding-planner/store-cover.jpg',
     galleryImages: [
       '/covers/wedding-planner/store-cover.jpg',
+      '/covers/wedding-planner/desktop-1.jpg',
+      '/covers/wedding-planner/desktop-2.jpg',
+      '/covers/wedding-planner/mobile-1.jpg',
+      '/covers/wedding-planner/mobile-2.jpg',
       '/covers/wedding-planner/notion-hero-cover.jpg'
     ],
-    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a7815f8287ebb3bcc8dba3',
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/Wedding-Planner-OS-41f677fed3a7815f8287ebb3bcc8dba3',
     version: 'v2.0 Executive Notion OS',
     folder: '23-wedding-planner-os',
     badge: '7-DB Wedding OS',
@@ -543,9 +555,13 @@ Day-Of Flow:    09:00 AM Bridal Suite -> 04:00 PM Ceremony -> 10:30 PM Reception
     image: '/covers/job-career/store-cover.jpg',
     galleryImages: [
       '/covers/job-career/store-cover.jpg',
+      '/covers/job-career/desktop-1.jpg',
+      '/covers/job-career/desktop-2.jpg',
+      '/covers/job-career/mobile-1.jpg',
+      '/covers/job-career/mobile-2.jpg',
       '/covers/job-career/notion-hero-cover.jpg'
     ],
-    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/41f677fed3a781429f3cc8f37496ea48',
+    liveDemoUrl: 'https://peridot-beanie-f98.notion.site/Job-Search-Career-Command-OS-41f677fed3a781429f3cc8f37496ea48',
     version: 'v2.0 Executive Notion OS',
     folder: '24-job-search-career-tracker',
     badge: '6-DB Career OS',
